@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>체육계열 수시 지원 전략 가이드 | 창원경일고·경일여고</title>
+<style>
+:root{
+  --navy:#152A4A; --blue:#2E5FA3; --blue-light:#EAF1FB;
+  --accent:#D97A2B; --accent-light:#FBEEE0;
+  --danger:#B23A34; --danger-light:#FBEAEA;
+  --safe:#2E7D52; --safe-light:#EAF6EF;
+  --bg:#F6F7FB; --card:#FFFFFF; --text:#22262E; --muted:#666B76; --border:#E1E4EC;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",-apple-system,BlinkMacSystemFont,sans-serif;
+  line-height:1.7; font-size:16px;
+}
+.wrap{max-width:920px; margin:0 auto; padding:0 20px 80px;}
+header.hero{
+  background:linear-gradient(135deg,var(--navy),var(--blue));
+  color:#fff; padding:44px 20px 34px; text-align:center;
+}
+header.hero .kicker{font-size:14px; letter-spacing:.08em; opacity:.85; margin-bottom:10px;}
+header.hero h1{font-size:clamp(24px,4vw,34px); margin:0 0 10px; line-height:1.35;}
+header.hero p.sub{font-size:15.5px; opacity:.92; margin:0 auto; max-width:640px;}
+header.hero .meta{margin-top:18px; font-size:13px; opacity:.75;}
+
+nav.toc{
+  position:sticky; top:0; z-index:50; background:rgba(255,255,255,.97);
+  border-bottom:1px solid var(--border); backdrop-filter:blur(4px);
+}
+nav.toc .inner{max-width:920px; margin:0 auto; padding:10px 20px; display:flex; gap:6px; overflow-x:auto; white-space:nowrap;}
+nav.toc a{
+  font-size:13.5px; color:var(--navy); text-decoration:none; padding:7px 12px;
+  border-radius:20px; background:var(--blue-light); flex:0 0 auto;
+}
+nav.toc a:hover{background:var(--blue); color:#fff;}
+
+section{padding:38px 0; border-bottom:1px dashed var(--border);}
+section:last-of-type{border-bottom:none;}
+.part-label{
+  display:inline-block; font-size:12.5px; font-weight:700; color:var(--blue);
+  background:var(--blue-light); padding:4px 10px; border-radius:6px; margin-bottom:10px; letter-spacing:.03em;
+}
+h2{font-size:23px; margin:0 0 6px; color:var(--navy);}
+h2 .sub{display:block; font-size:14px; font-weight:400; color:var(--muted); margin-top:4px;}
+h3{font-size:18px; color:var(--navy); margin:26px 0 10px; border-left:4px solid var(--blue); padding-left:10px;}
+p{margin:10px 0;}
+ul,ol{padding-left:22px;}
+li{margin:5px 0;}
+strong{color:var(--navy);}
+
+.callout{border-radius:10px; padding:16px 18px; margin:16px 0; font-size:15px;}
+.callout.info{background:var(--blue-light); border:1px solid #cfe0f5;}
+.callout.warn{background:var(--danger-light); border:1px solid #f0cfcd;}
+.callout.tip{background:var(--safe-light); border:1px solid #cbe7d6;}
+.callout.accent{background:var(--accent-light); border:1px solid #f1d9bd;}
+.callout b.tag{display:block; font-size:12.5px; letter-spacing:.05em; margin-bottom:6px; opacity:.8;}
+
+.stat-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:12px; margin:18px 0;}
+.stat-card{background:var(--card); border:1px solid var(--border); border-radius:12px; padding:16px 14px; text-align:center;}
+.stat-card .num{font-size:26px; font-weight:800; color:var(--navy);}
+.stat-card .lbl{font-size:12.5px; color:var(--muted); margin-top:4px;}
+
+.bar-row{display:flex; align-items:center; gap:10px; margin:10px 0; font-size:14px;}
+.bar-row .name{width:150px; flex:0 0 150px; color:var(--text);}
+.bar-track{flex:1; background:#eceff5; border-radius:6px; height:22px; position:relative; overflow:hidden;}
+.bar-fill{height:100%; border-radius:6px; background:var(--blue);}
+.bar-fill.ok{background:var(--safe);}
+.bar-fill.mid{background:var(--accent);}
+.bar-fill.low{background:#9aa3b5;}
+.bar-value{width:110px; flex:0 0 110px; font-size:13px; font-weight:700; color:var(--navy); text-align:right; white-space:nowrap;}
+
+table{width:100%; border-collapse:collapse; margin:14px 0; font-size:14px; background:var(--card);}
+th,td{border:1px solid var(--border); padding:9px 10px; text-align:left; vertical-align:top;}
+th{background:var(--navy); color:#fff; font-weight:600; font-size:13px;}
+tr:nth-child(even) td{background:#fafbfd;}
+.tbl-wrap{overflow-x:auto;}
+td.center, th.center{text-align:center;}
+
+.checklist{list-style:none; padding-left:0;}
+.checklist li{display:flex; gap:10px; align-items:flex-start; padding:6px 0; border-bottom:1px solid #eef0f5;}
+.checklist input[type=checkbox]{margin-top:4px; width:17px; height:17px; flex:0 0 17px;}
+
+.grid2{display:grid; grid-template-columns:1fr 1fr; gap:14px;}
+.card{background:var(--card); border:1px solid var(--border); border-radius:12px; padding:16px 18px;}
+.card h4{margin:0 0 8px; color:var(--navy); font-size:15.5px;}
+
+.type-badge{display:inline-block; font-size:12px; padding:2px 9px; border-radius:12px; font-weight:700; margin-right:6px;}
+.type-badge.edu{background:#e6effc; color:var(--blue);}
+.type-badge.sci{background:#fdf0e3; color:var(--accent);}
+
+fieldset{border:1px solid var(--border); border-radius:12px; padding:16px 18px; margin:16px 0;}
+legend{font-weight:700; color:var(--navy); padding:0 8px; font-size:14.5px;}
+
+.roadmap{display:grid; grid-template-columns:1fr; gap:14px;}
+.roadmap .stage{background:var(--card); border:1px solid var(--border); border-radius:12px; padding:16px 18px; border-left:6px solid var(--blue);}
+.roadmap .stage.g2{border-left-color:var(--accent);}
+.roadmap .stage.g3{border-left-color:var(--danger);}
+
+footer{background:var(--navy); color:#cdd6e8; padding:34px 20px; font-size:13px; line-height:1.8;}
+footer .wrap{max-width:920px; margin:0 auto;}
+footer a{color:#9cc0f0;}
+
+.totop{position:fixed; right:18px; bottom:18px; background:var(--navy); color:#fff; border-radius:50%; width:44px; height:44px; display:flex; align-items:center; justify-content:center; text-decoration:none; font-size:18px; box-shadow:0 4px 10px rgba(0,0,0,.2); opacity:.85;}
+
+@media (max-width:640px){
+  .grid2{grid-template-columns:1fr;}
+  .bar-row{flex-direction:column; align-items:flex-start;}
+  .bar-row .name{width:auto;}
+  .bar-track{width:100%;}
+  .bar-value{width:auto; text-align:left;}
+}
+
+@media print{
+  nav.toc, .totop{display:none;}
+  header.hero{background:none; color:#000; padding:10px 0;}
+  section{page-break-inside:avoid; border-bottom:none;}
+  body{font-size:12.5px; background:#fff;}
+  .callout, .card, .stat-card{border:1px solid #999;}
+  a{color:#000; text-decoration:none;}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="kicker">창원경일고등학교 · 창원경일여자고등학교 진로진학상담부</div>
+  <h1>체육계열 수시 지원 전략 가이드</h1>
+  <p class="sub">우리 학교 3개년(2024~2026학년도) 지원 사례로 알아보는 전형 선택과 준비 방향</p>
+  <div class="meta">학생·보호자 공용 배포본 · 2026. 7. 작성 · 문의: 진로진학상담실</div>
+</header>
+
+<nav class="toc">
+  <div class="inner">
+    <a href="#summary">3분 요약</a>
+    <a href="#parents">보호자께</a>
+    <a href="#part1">진로·학과 이해</a>
+    <a href="#part2">전형 4가지</a>
+    <a href="#part3">우리 학교 사례</a>
+    <a href="#part4">자가진단 워크북</a>
+    <a href="#part5">학년별 로드맵</a>
+    <a href="#part6">부록</a>
+  </div>
+</nav>
+
+<div class="wrap">
+
+<!-- ===================== 0. 3분 요약 ===================== -->
+<section id="summary">
+  <span class="part-label">PART 0</span>
+  <h2>3분 핵심 요약<span class="sub">우리 학교 사례로 확인하는 체육계열 입시의 현실과 준비 방향</span></h2>
+
+  <p>2024~2026학년도 3개년 동안 우리 학교(경일고·경일여고) 학생들이 체육계열 수시에 지원한 기록을 모아 분석했습니다. 숫자를 먼저 보여드립니다.</p>
+
+  <div class="stat-grid">
+    <div class="stat-card"><div class="num">69건</div><div class="lbl">3개년 총 지원 건수</div></div>
+    <div class="stat-card"><div class="num">4건</div><div class="lbl">최초 합격</div></div>
+    <div class="stat-card"><div class="num">7건</div><div class="lbl">충원(추가) 합격</div></div>
+    <div class="stat-card"><div class="num">약 16%</div><div class="lbl">지원 건수 대비 합격 통보 비율</div></div>
+  </div>
+  <p style="font-size:13px; color:var(--muted);">※ 69건은 학생 수가 아니라 <strong>원서 지원 건수</strong>입니다. 한 학생이 여러 대학에 지원한 사례가 포함되어 있으므로, 위 16%는 학생 개인의 합격률이나 진학률을 의미하지 않습니다.</p>
+
+  <p>가장 최근인 <strong>2026학년도만 보면 22건 지원 중 최초합격 0건, 충원합격 1건</strong>이었습니다. 반면 2024학년도는 28건 중 8건(약 29%)이 합격 통보로 이어졌습니다. 같은 학교, 비슷한 시기의 지원인데도 해에 따라 결과 편차가 이렇게 큽니다. &ldquo;체대는 원서만 넣으면 붙는다&rdquo;는 생각은 우리 학교 데이터로는 확인되지 않습니다.</p>
+
+  <div class="callout warn">
+    <b class="tag">3개년 지원 사례에서 확인된 경향</b>
+    3개년간 <strong>실기/실적위주 전형은 36건 지원 중 최초합격이 단 한 건도 없었습니다.</strong> 합격 통보는 모두 충원(추가합격) 단계에서 5건 나왔습니다. 학생부종합전형은 12건 중 4건(33%)이 합격 통보로 이어졌습니다. 다만 표본이 작고, 같은 학생의 복수 지원이 섞여 있으며, 지원 대학의 난도도 서로 달라 이를 &ldquo;학생부종합전형이 실기전형보다 유리하다&rdquo;는 뜻으로 단정할 수는 없습니다. 실기전형도 종목별 기록이 원자료에 없어, 결과의 원인을 내신·실기·지원 대학 수준 중 하나로 단정할 수 없습니다.
+  </div>
+
+  <h3>반드시 기억할 5가지</h3>
+  <ol>
+    <li><strong>체육교육과와 체육학과는 진로 자체가 다릅니다.</strong> 교사가 되고 싶은지, 지도자·트레이너·스포츠산업 쪽인지부터 정해야 전형이 보입니다.</li>
+    <li><strong>실기전형도 내신·수능을 무시할 수 없습니다.</strong> 실기 비중이 높아도 학생부와 수능최저를 함께 반영하는 대학이 많습니다.</li>
+    <li><strong>학교 내신등급과 대학별 환산등급은 다릅니다.</strong> 같은 성적도 대학이 어떤 과목을 어떻게 반영하느냐에 따라 유불리가 갈립니다.</li>
+    <li><strong>체육교육과는 수능최저가 1차 관문인 경우가 많습니다.</strong> 반면 체육학과·생활체육 계열의 실기전형은 최저가 없는 경우가 더 많습니다.</li>
+    <li><strong>이 자료는 합격선이 아니라 전략 점검 자료입니다.</strong> 표본이 작고 실기 기록이 빠져 있어, &ldquo;이 등급이면 여기는 된다/안 된다&rdquo;를 판정할 수 없습니다.</li>
+  </ol>
+
+  <div class="callout info">
+    <b class="tag">이 자료를 읽는 방법</b>
+    이 자료는 2024~2026학년도 3개년, 총 69건의 실제 지원 기록을 집계·분석한 것입니다. 개별 학생이 식별되지 않도록 모든 수치는 <strong>연도·전형·모집단위 단위로 집계</strong>했으며, 특정 학생의 성적·결과를 그대로 노출하는 사례 카드는 사용하지 않았습니다. 실기 종목별 기록이 원자료에 없어 불합격 원인을 &ldquo;성적 때문&rdquo;과 &ldquo;실기 때문&rdquo;으로 정확히 분리할 수 없다는 한계도 있습니다. 대입 전형 요강(모집인원, 수능최저, 반영교과 등)은 매년 바뀌므로, 실제 지원 시에는 반드시 해당 연도 대학 모집요강을 다시 확인하고 진로진학상담실과 상담하시기 바랍니다.
+  </div>
+</section>
+
+<!-- ===================== 0.5 보호자께 ===================== -->
+<section id="parents">
+  <span class="part-label">PART 0.5</span>
+  <h2>보호자께<span class="sub">가정에서 함께 확인하면 좋은 것들</span></h2>
+
+  <p>체육계열 입시는 자녀 혼자만의 준비로 끝나지 않습니다. 실기 훈련은 보통 고2~고3에 걸친 장기 투자이고, 그 방향이 잘못 잡히면 시간과 비용이 함께 소모됩니다. 아래 내용을 자녀와 함께 확인해 보시길 권합니다.</p>
+
+  <h3>&ldquo;운동을 잘하니 체대에 보내면 되겠다&rdquo;가 위험한 이유</h3>
+  <p>체육계열 지원 가능성은 한 가지 요소가 아니라 네 가지가 동시에 맞물려 결정됩니다.</p>
+  <div class="callout accent">
+    <strong>교과 환산점수 + 실기 환산점수 + 수능최저 충족 가능성 + 학생부·면접 경쟁력</strong><br>
+    이 중 하나라도 크게 무너지면, 나머지가 아무리 좋아도 결과가 뒤집힙니다. 특히 수능최저가 있는 전형에서는 교과·서류·실기 점수가 우수하더라도 최저를 충족하지 못하면 최종 합격 대상이 될 수 없습니다.
+  </div>
+
+  <h3>가정에서 확인할 3가지</h3>
+  <ul>
+    <li><strong>진로 방향</strong> &mdash; 자녀가 원하는 것이 &ldquo;교사&rdquo;인지 &ldquo;운동·지도·산업&rdquo; 쪽인지. 이 질문에 답이 없으면 어떤 전형도 방향을 잡기 어렵습니다.</li>
+    <li><strong>수능최저 충족 가능성</strong> &mdash; 목표 대학에 수능최저가 있는지, 있다면 최근 모의고사 성적으로 채울 수 있는 수준인지 고2 때부터 함께 점검해야 합니다.</li>
+    <li><strong>실기 기록의 객관적 측정</strong> &mdash; &ldquo;운동을 잘한다&rdquo;는 인상이 아니라, 대학이 요구하는 종목(제자리멀리뛰기, 메디신볼던지기, 왕복달리기, 좌전굴 등)을 공식 방식으로 측정한 기록이 있는지 확인해야 합니다.</li>
+  </ul>
+
+  <p>수시 실기고사는 대학에 따라 주로 <strong>9~11월</strong>에 실시되고, 정시 실기고사는 <strong>수능 이후 겨울철</strong>에 집중됩니다. 대학별 일정이 겹칠 수 있으므로 원서 접수 전에 실기고사 날짜와 이동 동선을 함께 확인해야 합니다.</p>
+
+  <div class="callout warn">
+    <b class="tag">부상 관리 당부</b>
+    무리한 단기 훈련으로 부상을 입어 실기고사 자체를 포기하는 경우가 매년 발생합니다. 훈련 강도는 반드시 전문 지도자·체육교사와 상의해 조절해야 합니다. <strong>수시</strong>는 여름철 훈련과 9~11월 실기 일정에, <strong>정시</strong>는 수능 이후 단기간 집중훈련과 겨울철 컨디션 관리에 각각 유의해야 합니다.
+  </div>
+
+  <div class="callout info">
+    <b class="tag">실기학원 상담 시 확인할 항목</b>
+    <ul style="margin:8px 0 0; padding-left:20px;">
+      <li>학생의 현재 기록을 실제 방식으로 측정했는가</li>
+      <li>대학별 종목과 배점표를 근거로 설명하는가</li>
+      <li>내신·모의고사 성적과 함께 지원 가능성을 판단하는가</li>
+      <li>상향 대학만 권하지 않는가</li>
+      <li>부상 관리와 회복 계획이 있는가</li>
+      <li>실기 일정 충돌을 확인해주는가</li>
+      <li>학교 진학상담 결과와 다르다면 그 근거가 무엇인가</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== 1부 ===================== -->
+<section id="part1">
+  <span class="part-label">PART 1</span>
+  <h2>체육계열, 진로부터 정리하기</h2>
+
+  <h3>체육교육과 vs 체육학과·스포츠과학계열</h3>
+  <div class="tbl-wrap">
+  <table>
+    <tr><th style="width:15%">구분</th><th>체육교육과</th><th>체육학과·스포츠과학·생활체육계열</th></tr>
+    <tr><td>목표</td><td>중·고등학교 체육교사 양성</td><td>스포츠지도·과학·건강·산업 인재 양성</td></tr>
+    <tr><td>주요 공부</td><td>교육학, 체육교과교육, 운동기능</td><td>운동생리학, 스포츠심리, 운동역학, 스포츠경영 등</td></tr>
+    <tr><td>교원자격</td><td>교원양성과정 이수 및 졸업요건 충족 시 중등학교 정교사 2급 취득 가능</td><td>대개 자동 취득되지 않음</td></tr>
+    <tr><td>주요 진로</td><td>체육교사, 교육기관</td><td>지도자, 트레이너, 운동처방사, 스포츠산업 등</td></tr>
+    <tr><td>입시 특징</td><td>모집인원이 적고 수능최저가 있는 대학이 많음</td><td>대학별 실기 반영 방식 차이가 크고, 최저가 없는 경우가 많음</td></tr>
+  </table>
+  </div>
+
+  <div class="callout tip">
+    운동을 좋아하는 것과 학생을 가르치는 것을 좋아하는 것은 다릅니다. 체육교사를 희망한다면 <strong>체육교육과</strong>를, 운동·건강·지도·산업 분야를 희망한다면 <strong>체육학과 계열</strong>을 먼저 검토해야 합니다.
+  </div>
+
+  <div class="callout warn">
+    <b class="tag">체육교사를 희망한다면 반드시 확인하세요</b>
+    체육교육과는 통상 교원양성과정을 포함하지만, 일반 체육학과의 교직과정은 모든 대학에 설치되어 있지 않습니다. 교직과정이 있더라도 입학자 전원이 자동으로 이수하는 것이 아니라, 입학 후 성적·면접 등으로 <strong>제한된 인원만 별도 선발</strong>하는 경우가 많습니다. &ldquo;체육학과에 가서 교직이수하면 교사가 될 수 있다&rdquo;고 단순하게 생각하지 말고, 지원 전 해당 대학의 교직과정 설치 여부·선발 인원·선발 기준을 반드시 확인해야 합니다. 관련 제도는 변경될 수 있습니다.
+  </div>
+
+  <h3>체육계열 학과, 진로별로 분류하면</h3>
+  <div class="grid2">
+    <div class="card"><h4>① 체육교사 트랙</h4>체육교육과, 체육교육전공</div>
+    <div class="card"><h4>② 스포츠지도·생활체육 트랙</h4>체육학과, 생활체육학과, 사회체육학과, 스포츠지도학과</div>
+    <div class="card"><h4>③ 스포츠과학·운동건강 트랙</h4>스포츠과학과, 체육과학부, 건강운동관리전공, 운동처방·재활전공</div>
+    <div class="card"><h4>④ 스포츠산업·경영 트랙</h4>스포츠산업학과, 스포츠경영학과, 스포츠마케팅 관련 전공(실기 없이 지원 가능한 경우가 많음)</div>
+  </div>
+
+  <h3>나에게 던져볼 질문</h3>
+  <ul>
+    <li>나는 &ldquo;학생을 가르치는 일&rdquo;에 진지하게 관심이 있는가?</li>
+    <li>운동·건강·산업 이야기를 들을 때 더 흥미를 느끼는가?</li>
+    <li>졸업 후 학교(중·고등학교)와 스포츠 현장(헬스, 구단, 센터 등) 중 어디가 더 떠오르는가?</li>
+    <li>임용고시 준비라는 긴 과정을 감당할 의향이 있는가?</li>
+  </ul>
+</section>
+
+<!-- ===================== 2부 ===================== -->
+<section id="part2">
+  <span class="part-label">PART 2</span>
+  <h2>체육계열 수시전형, 네 가지 경로</h2>
+
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>전형</th><th>주요 평가 요소</th><th>적합한 학생</th></tr>
+    <tr><td><span class="type-badge edu">학생부교과</span></td><td>대학별 교과 환산점수, 반영 교과·학기, 수능최저, 출결</td><td>내신이 안정적이고 수능최저 충족 가능성이 있는 학생</td></tr>
+    <tr><td><span class="type-badge edu">학생부종합</span></td><td>교과 성취도, 체육·건강 관련 탐구, 세부능력특기사항, 면접</td><td>학업·탐구가 충실하고 자신의 활동을 설명할 수 있는 학생</td></tr>
+    <tr><td><span class="type-badge sci">실기·실적위주</span></td><td>대학별 실기 종목·배점, 학생부 교과(대학에 따라), 수능최저(대학에 따라)</td><td>실기 기록이 우수하고 대학별 종목·배점을 정확히 파악한 학생</td></tr>
+    <tr><td><span class="type-badge sci">정시(수능+실기)</span></td><td>수능 영역별 반영비율, 실기 반영비율, 대학별 실기 종목</td><td>수시 결과에 대비해 수능·실기를 정시까지 이어가는 학생</td></tr>
+  </table>
+  </div>
+
+  <div class="callout warn">
+    <b class="tag">가장 많이 하는 오해 &mdash; &ldquo;내신이 낮으니 실기로 가면 된다?&rdquo;</b>
+    학생이 흔히 떠올리는 구조는 <em>&ldquo;내신이 낮다 → 실기전형에 지원한다&rdquo;</em>입니다. 하지만 실제 구조는 다음과 같습니다.<br><br>
+    <strong>체육계열 지원 가능성 = 교과 환산점수 + 실기 환산점수 + 수능최저 충족 가능성 + 모집인원·경쟁률</strong><br><br>
+    실기전형도 학생부를 반영하는 대학이 많고, 일부는 수능최저까지 있습니다. 모집인원이 적으면 실기 한 종목의 실수나 최저 미충족 하나가 전체 결과를 뒤집습니다. 우리 학교 데이터에서도 실기전형(36건)의 최초합격은 0건이었습니다&mdash;실기전형이 &ldquo;성적을 버리는 도망길&rdquo;이 아니라는 뜻입니다.
+  </div>
+
+  <div class="callout tip">
+    <b class="tag">체육계열에도 실기 없는 전형이 있습니다</b>
+    학생부교과·학생부종합·논술·수능 중심 전형으로 선발하는 체육계열 대학·학과도 있습니다. 내신·학생부·수능이 강한 학생은 실기전형만 고집하지 말고, 비실기전형과 관련 학과(스포츠경영, 스포츠산업, 건강운동관리, 재활·운동처방, 스포츠미디어 등 실기를 요구하지 않거나 비중이 낮은 학과)도 함께 검토해야 합니다. 다만 물리치료사처럼 별도 국가면허가 필요한 직업은 관련 학과 졸업만으로 자격이 주어지지 않으므로 진로 조사 시 확인이 필요합니다.
+  </div>
+
+  <div class="callout accent">
+    <b class="tag">수시 지원 규칙, 반드시 확인하세요</b>
+    4년제 대학 수시는 최대 <strong>6회</strong>까지 지원할 수 있습니다. 같은 대학의 복수 전형에 지원하는 경우도 대학이 정한 중복지원 허용 범위와 별개로 수시 지원 횟수에 포함될 수 있으므로 반드시 확인해야 합니다(전문대학은 일반적으로 수시 6회 제한에 포함되지 않지만 해당 연도 규정을 확인해야 합니다). 그리고 <strong>수시모집에 합격하면 최초합격·충원합격 여부와 관계없이, 등록하지 않더라도 정시모집·추가모집에는 지원할 수 없습니다.</strong> 그래서 수시 6장은 &ldquo;붙으면 실제로 다닐 대학&rdquo;을 중심으로 구성해야 합니다.
+  </div>
+
+  <p>수시에서 원하는 결과를 얻지 못했더라도 끝이 아닙니다. <strong>수능과 실기 준비는 정시까지 이어가야</strong> 하며, 정시는 수시와 전혀 다른 반영 방식(수능 비중 확대)을 가진 대학이 많으므로 수시 원서 접수 전부터 정시 카드도 함께 점검해야 합니다.</p>
+</section>
+
+<!-- ===================== 3부: 데이터 ===================== -->
+<section id="part3">
+  <span class="part-label">PART 3</span>
+  <h2>우리 학교 3개년(2024~2026) 지원 사례가 말해주는 것<span class="sub">경일고·경일여고 통합 집계 · 총 69건</span></h2>
+
+  <p>아래 수치는 개인을 특정할 수 없도록 연도·전형·모집단위 단위로 집계한 것입니다. 특정 학생의 성적과 합불 결과를 짝지은 사례 카드는 사용하지 않았습니다.</p>
+
+  <h3>연도별 결과</h3>
+  <div class="bar-row"><div class="name">2024학년도 (28건)</div><div class="bar-track"><div class="bar-fill ok" style="width:29%"></div></div><div class="bar-value">8건 · 29%</div></div>
+  <div class="bar-row"><div class="name">2025학년도 (19건)</div><div class="bar-track"><div class="bar-fill mid" style="width:11%"></div></div><div class="bar-value">2건 · 11%</div></div>
+  <div class="bar-row"><div class="name">2026학년도 (22건)</div><div class="bar-track"><div class="bar-fill low" style="width:5%"></div></div><div class="bar-value">1건 · 5%</div></div>
+  <p style="font-size:13.5px; color:var(--muted);">※ &ldquo;합격 통보&rdquo;는 최초합격+충원합격을 합한 것이며, 지원 건수 기준입니다(학생 수 기준이 아님). 해마다 지원 대학 구성, 지원자 성적대, 모집요강 자체가 달라 연도별 단순 비교는 참고용입니다.</p>
+
+  <h3>전형유형별 결과 &mdash; 가장 뚜렷한 차이</h3>
+  <div class="bar-row"><div class="name">학생부종합 (12건)</div><div class="bar-track"><div class="bar-fill ok" style="width:33%"></div></div><div class="bar-value">4건 · 33%</div></div>
+  <div class="bar-row"><div class="name">실기/실적위주 (36건)</div><div class="bar-track"><div class="bar-fill mid" style="width:14%"></div></div><div class="bar-value">5건(충원) · 14%</div></div>
+  <div class="bar-row"><div class="name">학생부교과 (21건)</div><div class="bar-track"><div class="bar-fill low" style="width:10%"></div></div><div class="bar-value">2건 · 10%</div></div>
+
+  <div class="callout info">
+    <b class="tag">해석할 때 주의할 점</b>
+    3개년 지원 사례에서는 학생부종합전형 12건 중 4건이 합격 통보로 이어졌습니다. 다만 표본이 작고 지원 대학·학생 구성도 서로 다르므로, 이를 &ldquo;학생부종합전형이 실기전형보다 일반적으로 유리하다&rdquo;는 의미로 해석해서는 안 됩니다. 종합전형에 지원한 학생들의 학업·탐구 역량 자체가 이미 높았을 가능성(선별 효과)도 함께 고려해야 합니다. 우리 학교 사례에서는 실기전형 지원(36건, 전체의 52%)이 합격으로 연결되는 비율이 높지 않았습니다. 그러나 원자료에 종목별 실기 기록이 없으므로, 그 원인을 내신·실기·지원 대학 수준 중 하나로 단정할 수는 없습니다.
+  </div>
+
+  <h3>모집단위 계열별 결과</h3>
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>계열</th><th class="center">지원 건수</th><th class="center">합격 통보(최초+충원)</th><th class="center">비율</th></tr>
+    <tr><td>체육교육과 계열</td><td class="center">40건</td><td class="center">8건</td><td class="center">20.0%</td></tr>
+    <tr><td>체육학과·생활체육 등 계열</td><td class="center">29건</td><td class="center">3건 (전부 충원)</td><td class="center">10.3%</td></tr>
+  </table>
+  </div>
+  <p>체육교육과 계열은 모집인원이 적어 경쟁이 치열하지만, 학생부종합·교과의 최초합격 사례가 이 계열에서 나왔습니다. 체육학과 계열은 지원 건수는 비슷하게 많지만 합격 통보가 모두 충원 단계에서 나왔습니다.</p>
+
+  <h3>3개년간 자주 지원한 대학 (건수 기준)</h3>
+  <p style="font-size:14px;">경남대학교 10건 · 경북대학교 7건 · 국립창원대학교 6건 · 동의대학교 4건 · 경상국립대학교 4건 · 동아대학교 4건 · 중앙대학교 3건 순으로 많았고, 그 외 20여 개 대학에 1~2건씩 분산 지원했습니다.</p>
+
+  <h3>3개년 지원 현황 요약표</h3>
+  <p>대학·연도별 개별 지원 내역은 표본이 작은 학교에서 &ldquo;대학명+연도+전형+결과&rdquo; 조합만으로도 특정 학생이 간접적으로 드러날 수 있어 이 페이지에는 싣지 않았습니다. 아래는 전형·계열 단위로만 집계한 요약표입니다.</p>
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>구분</th><th class="center">지원 건수</th><th class="center">합격 통보 건수</th><th>해석</th></tr>
+    <tr><td>학생부종합</td><td class="center">12</td><td class="center">4</td><td>소수 표본이므로 일반화 금지</td></tr>
+    <tr><td>학생부교과</td><td class="center">21</td><td class="center">2</td><td>대학별 환산과 수능최저 확인 필요</td></tr>
+    <tr><td>실기·실적</td><td class="center">36</td><td class="center">5</td><td>전부 충원합격, 종목별 실기 기록은 없음</td></tr>
+    <tr><td>체육교육과 계열</td><td class="center">40</td><td class="center">8</td><td>교과·수능최저 경쟁력이 중요</td></tr>
+    <tr><td>체육학과 계열</td><td class="center">29</td><td class="center">3</td><td>대학별 실기 종목·배점 분석 필요</td></tr>
+  </table>
+  </div>
+  <p style="font-size:12.5px; color:var(--muted);">※ 대학별 세부 지원 사례(어느 대학에 몇 명이 지원해 어떤 결과를 받았는지)는 개인정보 보호를 위해 공개하지 않으며, 개별 상담 시 진로진학상담실이 보유한 집계자료 범위에서만 참고합니다. 원본 엑셀(성적·개별 결과 포함)은 교사용 자료로 별도 관리되며 이 페이지에는 포함되어 있지 않습니다.</p>
+
+  <h3>수능최저학력기준, 대학마다 이렇게 다릅니다</h3>
+  <p>같은 &ldquo;체육교육과&rdquo;라도 수능최저 요구 수준은 대학마다 크게 다릅니다. 우리 학교 학생들이 실제 확인했던 기준 중 일부를 강도순으로 정리했습니다. <strong>매년 바뀌므로 반드시 해당 연도 모집요강을 다시 확인하세요.</strong></p>
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>강도</th><th>기준 예시</th><th>비고</th></tr>
+    <tr><td>엄격</td><td>상위 2개 영역 등급 합 6~7 이내</td><td>거점 국립대 체육교육과에 많은 유형. 탐구는 대개 상위 1과목 반영</td></tr>
+    <tr><td>중간</td><td>상위 2개 영역 합 8~10, 또는 3개 영역 합 10~13 이내</td><td>한국사 등급 조건이나 특정 영역 필수 응시가 함께 붙는 경우가 있음</td></tr>
+    <tr><td>완화</td><td>4개 영역 합 14 이내 등</td><td>수학 미적분/기하 응시 시 등급 합을 상향 조정해주는 대학도 있음</td></tr>
+    <tr><td>없음</td><td>수능최저 미적용</td><td>체육학과·생활체육 계열의 실기전형 다수가 이 유형</td></tr>
+  </table>
+  </div>
+  <p>학생이 직접 확인해야 할 6항목: <strong>①반영 영역(국/수/영/탐 중 몇 개) ②합산 방식(상위 2개합인지 3개합인지) ③탐구 반영(1과목인지 2과목 평균인지) ④필수 응시 과목 여부 ⑤한국사 별도 기준 ⑥실기전형에도 최저가 있는지</strong>. 수능최저는 원서 접수 후 준비하는 조건이 아닙니다. 고2 때부터 모의고사 성적으로 충족 가능성을 점검해야 합니다.</p>
+
+  <h3>학교 내신과 대학 환산등급은 다릅니다</h3>
+  <p>대학마다 반영 교과(국영수사, 국영수과, 상위 10과목 등)와 학기 반영 범위가 다르기 때문에, 같은 학교 내신이라도 대학별 환산등급은 달라집니다. 우리 학교 3개년 지원 기록을 보면, <strong>학교 내신등급보다 대학 환산등급이 유리하게 바뀐 사례가 다수였고, 일부는 1등급 가까이 유리해지기도 했습니다.</strong> 반대로 환산 후 거의 차이가 없거나 불리해진 사례도 있었습니다. &ldquo;내 등급이 몇이니까 여기는 안전하다&rdquo;는 판단은 위험하며, 반드시 지원하려는 대학의 반영 방식으로 직접 환산해봐야 합니다.</p>
+
+  <h3>이 데이터에서 확인한 5가지 메시지</h3>
+  <ol>
+    <li><strong>수능최저를 적용하는 체육교육과 전형에서는 최저 충족이 핵심 관문입니다.</strong> 학생부·실기가 아무리 좋아도 최저를 못 채우면 결과가 나오지 않는 대학이 많습니다.</li>
+    <li><strong>우리 학교 3개년 사례에서는 실기전형 최초합격이 확인되지 않았습니다.</strong> 이는 실기전형 전체가 불리하다는 뜻은 아니며, 종목별 실기 기록이 없어 원인을 단정할 수 없습니다.</li>
+    <li><strong>대학 환산등급을 직접 계산해봐야 합니다.</strong> 학교 내신 순위만으로는 유불리를 알 수 없습니다.</li>
+    <li><strong>불합격은 지원 금지선이 아닙니다.</strong> 소수 사례의 불합격을 &ldquo;이 등급대는 안 된다&rdquo;로 단정할 수 없습니다. 최저 미충족, 실기 부족, 경쟁률 등 원인이 섞여 있고, 원자료에 실기 점수가 없어 정확히 분리할 수 없습니다.</li>
+    <li><strong>충원합격까지 확인해야 합니다.</strong> 3개년 합격 통보 11건 중 7건(64%)이 충원 단계에서 나왔습니다. 최초 발표만 보고 결과를 단정하면 안 됩니다.</li>
+  </ol>
+</section>
+
+<!-- ===================== 4부: 워크북 ===================== -->
+<section id="part4">
+  <span class="part-label">PART 4</span>
+  <h2>나의 전략 설계 워크북<span class="sub">직접 채워보고 상담실에 가져오세요</span></h2>
+
+  <h3>5영역 자가진단 체크리스트</h3>
+  <p><strong>진로</strong></p>
+  <ul class="checklist">
+    <li><input type="checkbox"><span>체육교육과와 체육학과의 차이를 설명할 수 있다.</span></li>
+    <li><input type="checkbox"><span>희망 학과의 교육과정을 확인했다.</span></li>
+    <li><input type="checkbox"><span>졸업 후 진로를 3개 이상 말할 수 있다.</span></li>
+  </ul>
+  <p><strong>교과</strong></p>
+  <ul class="checklist">
+    <li><input type="checkbox"><span>희망 대학의 반영 교과(국영수사/국영수과/상위 n과목 등)를 알고 있다.</span></li>
+    <li><input type="checkbox"><span>내 성적을 그 대학 방식으로 환산해본 적이 있다.</span></li>
+    <li><input type="checkbox"><span>3학년 1학기까지 성적 향상 가능성을 점검했다.</span></li>
+  </ul>
+  <p><strong>수능최저</strong></p>
+  <ul class="checklist">
+    <li><input type="checkbox"><span>목표 대학의 수능최저 유형(2합/3합/한국사 조건 등)을 알고 있다.</span></li>
+    <li><input type="checkbox"><span>최근 모의고사 성적으로 최저 충족 가능성을 계산해봤다.</span></li>
+    <li><input type="checkbox"><span>최저 충족을 위한 주력 영역을 정했다.</span></li>
+  </ul>
+  <p><strong>실기</strong></p>
+  <ul class="checklist">
+    <li><input type="checkbox"><span>희망 대학의 실기 종목과 배점표를 확인했다.</span></li>
+    <li><input type="checkbox"><span>공식 방식으로 현재 기록을 측정했다.</span></li>
+    <li><input type="checkbox"><span>약한 종목과 부상 위험을 알고 있다.</span></li>
+  </ul>
+  <p><strong>학생부·면접</strong></p>
+  <ul class="checklist">
+    <li><input type="checkbox"><span>체육 활동이 &ldquo;했다&rdquo;로 끝나지 않고, 배우고 느낀 점이 기록되어 있다.</span></li>
+    <li><input type="checkbox"><span>체육 외 교과에서도 관련 탐구를 수행했다.</span></li>
+    <li><input type="checkbox"><span>활동의 동기·과정·결과를 말로 설명할 수 있다.</span></li>
+  </ul>
+
+  <h3>나는 어떤 유형인가 &mdash; 강점 조합으로 판단하기</h3>
+  <p>내신 등급만으로 &ldquo;이 대학은 가능/불가능&rdquo;을 판단하는 표는 만들 수 없습니다. 대신 아래처럼 <strong>강점의 조합</strong>으로 우선 검토할 전형을 정합니다.</p>
+  <div class="tbl-wrap">
+  <table>
+    <tr><th>유형</th><th>특징</th><th>우선 검토 전형</th></tr>
+    <tr><td>교과·수능 우수형</td><td>내신과 수능이 강함</td><td>학생부교과전형, 체육교육과 중심</td></tr>
+    <tr><td>실기 우수형</td><td>실기 기록이 강함</td><td>실기 반영률 높은 대학 중심</td></tr>
+    <tr><td>학생부 우수형</td><td>탐구·활동·면접이 강함</td><td>학생부종합전형 중심</td></tr>
+    <tr><td>균형형</td><td>교과·실기·수능이 고르게 안정</td><td>전형을 분산해서 지원</td></tr>
+    <tr><td>보완 필요형</td><td>실기와 수능최저가 모두 불안</td><td>대학군 확대, 정시 병행 검토</td></tr>
+  </table>
+  </div>
+
+  <h3>수시 6장 설계 4단계</h3>
+  <ol>
+    <li><strong>진로 결정</strong> &mdash; 체육교사 / 생활체육지도 / 스포츠과학·건강 / 스포츠산업 중 방향 정하기</li>
+    <li><strong>강점 확인</strong> &mdash; 교과 / 수능 / 실기 / 학생부·면접 중 무엇이 가장 강한지 점검</li>
+    <li><strong>대학별 환산</strong> &mdash; 교과 환산등급, 실기 환산점수, 수능최저 충족 가능성, 최근 경쟁률·충원율 확인</li>
+    <li><strong>6장 배치</strong> &mdash; 상향 1~2개, 적정 2~3개, 안정 1~2개. 단, 상향·적정·안정은 <strong>내신만이 아니라 교과+실기+수능최저+모집인원+충원율+일정 충돌</strong>을 함께 고려해서 정합니다.</li>
+  </ol>
+
+  <fieldset>
+    <legend>상담 전 지원표 (직접 작성해서 상담실로)</legend>
+    <div class="tbl-wrap">
+    <table>
+      <tr><th>대학·학과</th><th>전형</th><th>모집인원</th><th>내 환산등급</th><th>실기 종목</th><th>현재 기록</th><th>수능최저</th><th>최근 충원율</th><th>판단</th></tr>
+      <tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+      <tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+      <tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+      <tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+      <tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+      <tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    </table>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend>실기 기록표</legend>
+    <div class="tbl-wrap">
+    <table>
+      <tr><th>종목</th><th>현재 기록</th><th>목표 기록</th><th>대학 만점 기준</th><th>측정일</th><th>보완점</th></tr>
+      <tr><td>제자리멀리뛰기</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+      <tr><td>메디신볼 던지기</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+      <tr><td>왕복달리기</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+      <tr><td>좌전굴</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+      <tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    </table>
+    </div>
+  </fieldset>
+</section>
+
+<!-- ===================== 5부: 로드맵 ===================== -->
+<section id="part5">
+  <span class="part-label">PART 5</span>
+  <h2>학년별 준비 로드맵</h2>
+  <div class="roadmap">
+    <div class="stage g1">
+      <h4 style="margin:0 0 8px; color:var(--navy);">고1</h4>
+      체육교육과와 체육학과의 차이 이해 · 국/영/수/탐 기본 학업 관리 · 다양한 체육활동 경험 · 체육 관련 관심 주제 탐색 · 기초체력과 부상 예방
+    </div>
+    <div class="stage g2">
+      <h4 style="margin:0 0 8px; color:var(--navy);">고2</h4>
+      세부 진로 방향 결정(교사 vs 학과 계열) · 대학별 실기 종목 조사 · 공식 방식 기록 측정 시작 · 학생부 탐구 심화 · 수능최저 주력 영역 선정 · 대학별 환산등급 1차 계산
+    </div>
+    <div class="stage g3">
+      <h4 style="margin:0 0 8px; color:var(--navy);">고3</h4>
+      <strong>3월</strong> 목표 대학군 설정 &rarr; <strong>4~6월</strong> 환산등급·실기 기록 정밀 분석 &rarr; <strong>6~8월</strong> 실기 집중훈련과 부상 관리 &rarr; <strong>9월</strong> 수시 6장 확정 &rarr; <strong>수능까지</strong> 최저 준비 유지 &rarr; 실기 일정·이동 동선 확인 &rarr; 충원 연락까지 관리
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 6부: 부록 ===================== -->
+<section id="part6">
+  <span class="part-label">PART 6</span>
+  <h2>부록<span class="sub">학생부종합 탐구주제 방향 &amp; 상담 안내</span></h2>
+
+  <p>학생부종합전형을 준비한다면, &ldquo;축구를 열심히 했다&rdquo;를 넘어 아래와 같은 방향으로 탐구를 확장해볼 수 있습니다. 자세한 주제 목록과 사례는 별도의 <strong>&lsquo;체육계열 학생부 탐구 가이드&rsquo;</strong>에서 다룹니다.</p>
+  <div class="grid2">
+    <div class="card"><h4>체육교육</h4>경쟁 중심 vs 협동 중심 체육수업이 참여도에 미치는 영향, 장애학생 통합체육 수업 설계 등</div>
+    <div class="card"><h4>스포츠과학</h4>운동 강도와 심박수 회복력, 운동역학을 활용한 동작(투구·슈팅) 분석 등</div>
+    <div class="card"><h4>스포츠심리</h4>경기 불안과 루틴, 동기 유형과 운동 지속성, 팀 응집력과 경기력 등</div>
+    <div class="card"><h4>스포츠사회·산업</h4>지역 생활체육시설 접근성 격차, 프로스포츠 구단 팬덤 마케팅 사례 등</div>
+  </div>
+
+  <h3>상담 전 최종 체크리스트</h3>
+  <ul class="checklist">
+    <li><input type="checkbox"><span>4부의 자가진단 체크리스트를 모두 채웠다.</span></li>
+    <li><input type="checkbox"><span>상담 전 지원표에 최소 3개 대학을 채워왔다.</span></li>
+    <li><input type="checkbox"><span>실기 기록표를 최근 1개월 내 기록으로 채웠다.</span></li>
+    <li><input type="checkbox"><span>최근 모의고사 성적표를 준비했다.</span></li>
+  </ul>
+
+  <div class="callout info">
+    <b class="tag">상담 신청</b>
+    이 워크북을 채운 뒤 담임교사 또는 진로진학상담실로 오시면, 개별 성적과 실기 기록을 바탕으로 한 맞춤 상담을 진행합니다. 학교 차원의 3개년 지원 데이터는 교사용 분석 자료로 별도 관리되며, 상담 시 필요한 범위에서만 참고 자료로 활용됩니다.
+  </div>
+</section>
+
+</div>
+
+<a href="#summary" class="totop" title="맨 위로">&#8593;</a>
+
+<footer>
+  <div class="wrap">
+    <strong>자료의 한계와 개인정보 보호 안내</strong><br>
+    이 자료의 통계는 2024~2026학년도 경일고·경일여고 체육계열 수시 지원 기록(총 69건)을 연도·전형·모집단위 단위로 집계한 것입니다. 표본이 크지 않고 실기 종목별 세부 기록이 원자료에 없어, 개별 불합격의 원인을 &ldquo;내신 때문&rdquo;, &ldquo;실기 때문&rdquo;으로 단정할 수 없습니다. 특정 학생을 추정할 수 있는 성적·결과 조합은 게재하지 않았습니다. 대학별 모집인원·수능최저·실기 종목 등은 매년 변경되므로, 실제 지원 시에는 반드시 해당 연도 대학 모집요강 원문을 확인하시기 바랍니다. 이 자료는 합격 가능성을 보장하거나 특정 대학 합격선을 제시하는 자료가 아니라, 지원 전략을 점검하기 위한 참고 자료입니다.<br><br>
+    문의: 창원경일고등학교·창원경일여자고등학교 진로진학상담부
+  </div>
+</footer>
+
+</body>
+</html>
